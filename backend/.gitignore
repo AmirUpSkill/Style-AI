@@ -1,0 +1,399 @@
+# ==============================================================================
+# STYLE-AI BACKEND - FASTAPI SPECIFIC .GITIGNORE
+# ==============================================================================
+
+# ==============================================================================
+# PYTHON SPECIFIC
+# ==============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+# .python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+Pipfile.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+poetry.lock
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#pdm.lock
+#   pdm stores project-wide configurations in .pdm.toml, but it is recommended to not include it
+#   in version control.
+#   https://pdm.fming.dev/#use-with-ide
+.pdm.toml
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.env.*
+!.env.example
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ==============================================================================
+# FASTAPI SPECIFIC
+# ==============================================================================
+
+# FastAPI logs
+*.log
+logs/
+log/
+
+# SQLAlchemy
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Alembic (Database migrations)
+alembic/versions/*.py
+!alembic/versions/__init__.py
+alembic.ini.bak
+
+# ==============================================================================
+# TESTING & COVERAGE
+# ==============================================================================
+
+# pytest
+.pytest_cache/
+.cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.nox/
+
+# Tox
+.tox/
+
+# ==============================================================================
+# API KEYS & SECRETS
+# ==============================================================================
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.staging
+
+# API keys
+*.key
+*.pem
+api-keys.json
+secrets.json
+.secrets/
+secrets/
+
+# FireCrawl API keys (specific to this project)
+firecrawl-api-key.txt
+.firecrawl-key
+
+# ==============================================================================
+# DATABASE & DATA
+# ==============================================================================
+
+# Local database files
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Database dumps and backups
+*.sql
+*.dump
+*.backup
+data/
+backups/
+dumps/
+
+# PostgreSQL specific
+*.pid
+
+# ==============================================================================
+# DEVELOPMENT & DEBUGGING
+# ==============================================================================
+
+# Debugging tools
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm/IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# ==============================================================================
+# PROFILING & MONITORING
+# ==============================================================================
+
+# Profiling data
+*.prof
+*.pstats
+
+# Monitoring and APM
+.sentry-env
+newrelic.ini
+
+# ==============================================================================
+# DEPLOYMENT & DOCKER
+# ==============================================================================
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+*.dockerfile.bak
+
+# Deployment scripts
+deploy.sh
+deploy.bat
+
+# Kubernetes
+*.k8s.yml
+*.kube.yml
+
+# ==============================================================================
+# TEMPORARY & CACHE FILES
+# ==============================================================================
+
+# General temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Cache directories
+.cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+
+# ==============================================================================
+# DOCUMENTATION
+# ==============================================================================
+
+# Sphinx build
+docs/_build/
+docs/build/
+
+# mkdocs
+site/
+
+# ==============================================================================
+# OS SPECIFIC
+# ==============================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==============================================================================
+# MISC
+# ==============================================================================
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Uploads (if any)
+uploads/
+media/
+
+# Custom directories
+scratch/
+playground/
+experiments/
